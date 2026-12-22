@@ -1,0 +1,10 @@
+# Raw source data (download from Kaggle - see README)
+archive/
+
+# Local session state
+.clock.json
+
+# OS / editor noise
+Thumbs.db
+.vscode/
+.DS_Store
