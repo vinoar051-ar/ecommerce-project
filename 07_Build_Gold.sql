@@ -7,8 +7,8 @@ CREATE OR ALTER VIEW gold.dim_customers AS
         c.customer_city AS city,
         c.customer_state AS state,
         c.customer_zip_code_prefix AS zip_code,
-        COALESCE(g.geolocation_lat,'N/A') AS latitude,
-        COALESCE(g.geolocation_lng,'N/A') AS longitude
+        g.geolocation_lat AS latitude,
+        g.geolocation_lng AS longitude
 
 
     FROM silver.olist_customers c
